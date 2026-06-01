@@ -1,0 +1,37 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
+package com.poo.cliente;
+
+/**
+ *
+ * @author PROFESIONAL
+ */
+
+public class MilkshakeTopsy implements Milkshake {
+
+    public MilkshakeTopsy() {
+        System.out.println("Se creo Milkshake Topsy");
+    }
+
+    @Override
+    public void prepararMezcla() {
+        
+    }
+
+    @Override
+    public void licuar() {
+        
+    }
+
+    @Override
+    public void servirVaso() {
+        
+    }
+
+    @Override
+    public void agregarToppings() {
+        
+    }
+}
